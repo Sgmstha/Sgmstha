@@ -21,14 +21,6 @@
 
 ---
 
-### Live Preview — What My UI Looks Like
-
-> *Tip: Record a 4–6 second loop (1280×720) of your 3D portfolio or Flutter dashboard, drag-and-drop the `.mp4` or `.gif` directly into the GitHub README editor, and replace the line below with the generated asset link.*
-
-<!-- Drag & drop your 5-second demo .mp4 or .gif here so recruiters see real motion immediately -->
-
----
-
 ### Core Stack
 
 `React` · `Next.js` · `TypeScript` · `Tailwind CSS` · `Flutter` · `Dart` · `Laravel` · `REST APIs` · `Git`
